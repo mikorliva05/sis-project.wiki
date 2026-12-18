@@ -1,3 +1,5 @@
+[Back to progress reports](https://github.com/mikorliva05/sis-project/wiki/Home#progress-reports)
+
 ## Completed work
 
 - Added commands to add, list, update, and delete student records.
