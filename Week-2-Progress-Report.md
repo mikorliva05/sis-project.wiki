@@ -1,3 +1,5 @@
+[Back to progress reports](https://github.com/mikorliva05/sis-project/wiki#progress-reports)
+
 ## Completed work
 
 - Started PostgreSQL in Docker and configured a named volume for persistent data.
