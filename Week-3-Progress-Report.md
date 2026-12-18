@@ -4,3 +4,10 @@
 - Validated student IDs and email addresses before database operations.
 - Used parameterized SQL and transactions for changes to student records.
 - Added operation and error logs. A failed database connection returns exit code `1`.
+
+## Testing and CI
+
+- CTest ran 11 checks covering student ID and email validation.
+- The Docker integration suite passed all 10 checks using a temporary PostgreSQL container.
+- GitHub Actions runs ShellCheck, the CMake build, CTest, and the Docker integration suite.
+- The shared validation header was moved to `include/`. CMake and the Docker build were updated to use the new layout.
