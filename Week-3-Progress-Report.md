@@ -11,3 +11,11 @@
 - The Docker integration suite passed all 10 checks using a temporary PostgreSQL container.
 - GitHub Actions runs ShellCheck, the CMake build, CTest, and the Docker integration suite.
 - The shared validation header was moved to `include/`. CMake and the Docker build were updated to use the new layout.
+
+## Release and distribution
+
+- Added `reset.sh` to remove project resources and `push.sh` to publish the application image.
+- Completed `README.md`, `INSTALL.md`, and `MANUAL.md`.
+- Published the application image on Docker Hub with the `v1.0` and `latest` tags.
+- Merged the submission changes into `main` and published the GitHub `v1.0` release.
+- Verified that the submission ZIP contains `include/validation.hpp`.
