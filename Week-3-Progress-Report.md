@@ -19,3 +19,9 @@
 - Published the application image on Docker Hub with the `v1.0` and `latest` tags.
 - Merged the submission changes into `main` and published the GitHub `v1.0` release.
 - Verified that the submission ZIP contains `include/validation.hpp`.
+
+## Next steps
+
+- Prepare the slides and demo script for the December 28 presentation.
+- Rehearse starting the system and demonstrating a full add, list, update, and delete cycle.
+- Prepare to explain the Docker network, PostgreSQL data volume, and automated tests during the Q&A.
