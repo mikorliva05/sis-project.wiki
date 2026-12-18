@@ -16,3 +16,9 @@
 
 - [Week 2 Progress Report](https://github.com/mikorliva05/sis-project/wiki/Week-2-Progress-Report)
 - [Week 3 Progress Report](https://github.com/mikorliva05/sis-project/wiki/Week-3-Progress-Report)
+
+## Project resources
+
+- [Source code and documentation](https://github.com/mikorliva05/sis-project)
+- [GitHub v1.0 release](https://github.com/mikorliva05/sis-project/releases/tag/v1.0)
+- [Docker Hub application image](https://hub.docker.com/r/denizmercan/sis-project-app)
