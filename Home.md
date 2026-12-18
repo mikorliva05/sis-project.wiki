@@ -11,3 +11,8 @@
 - Run PostgreSQL in Docker with a named volume for persistent data.
 - Connect the application and PostgreSQL containers on a private bridge network.
 - Implement container startup, database readiness checks, and cleanup in Bash.
+
+## Progress reports
+
+- [Week 2 Progress Report](https://github.com/mikorliva05/sis-project/wiki/Week-2-Progress-Report)
+- [Week 3 Progress Report](https://github.com/mikorliva05/sis-project/wiki/Week-3-Progress-Report)
